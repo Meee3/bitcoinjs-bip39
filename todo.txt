@@ -1,0 +1,13 @@
+Construir um gerador de carteiras de bitcoin
+
+Importar para um software gerenciador de carteiras
+
+Realizar transações de envio e recebimento de bitcoins
+
+
+LInguagem: js 
+Electrum bitcoin wallet 
+Bitcoin faucet generator
+
+Geramos pelo backend, pelo nodejs e depois importamos para electrum e passamos para um gerenciador de blocos.
+
